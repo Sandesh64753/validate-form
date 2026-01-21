@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <div class="form-container">
+            <h2>Job Application Form</h2>
+
+            <form id="jobForm">
+
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Name" id="Name">
+                    <small class="error" id="nameError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="text" placeholder="Email" id="Email">
+                    <small class="error" id="emailError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="text" placeholder="Phone Number" id="phone-number">
+                    <small class="error" id="phoneError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea rows="4" id="message"></textarea>
+                    <small class="error" id="messageError"></small>
+                </div>
+
+                <button type="submit">Apply Now</button>
+
+            </form>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
